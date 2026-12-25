@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150" role="img" aria-labelledby="t">
+<title id="t">Every project here is written up with its limits, not just its results.</title>
+<defs><clipPath id="r"><rect width="1200" height="150" rx="16"/></clipPath><linearGradient id="w" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3B1447"/><stop offset="1" stop-color="#1D0824"/></linearGradient></defs><g clip-path="url(#r)"><path fill="#BEB7DF" fill-opacity=".25"><animate attributeName="d" dur="10s" repeatCount="indefinite" values="M0 70 C300 40 500 100 800 70 C1000 50 1100 80 1200 65 V150 H0Z;M0 60 C250 90 550 40 800 75 C1000 95 1100 55 1200 70 V150 H0Z;M0 70 C300 40 500 100 800 70 C1000 50 1100 80 1200 65 V150 H0Z"/></path>
+<path fill="url(#w)"><animate attributeName="d" dur="13s" repeatCount="indefinite" values="M0 90 C250 70 450 115 700 92 C950 70 1050 105 1200 88 V150 H0Z;M0 85 C300 110 500 75 750 98 C950 115 1080 80 1200 92 V150 H0Z;M0 90 C250 70 450 115 700 92 C950 70 1050 105 1200 88 V150 H0Z"/></path>
+</g><text x="600" y="132" text-anchor="middle" font-family="'Cormorant Garamond', Garamond, 'Times New Roman', Georgia, serif" font-size="18" font-style="italic" fill="#BEB7DF">Every project here is written up with its limits, not just its results.</text>
+</svg>
