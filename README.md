@@ -27,7 +27,7 @@ Now I build and test security tools, with a growing focus on securing AI systems
 <p align="center">
   <a href="https://github.com/sonuupendra/Phishing_Mail_Detector"><img src="./assets/card-phishshield.svg" width="32%" alt="PhishShield: a Python phishing email detector. In progress." /></a>
   <a href="https://github.com/sonuupendra/Python-Network-Port-Scanner.git"><img src="./assets/card-scanner.svg" width="32%" alt="Port scanner: a Python scanner built on Nmap. Complete." /></a>
-  <a href="https://github.com/sonuupendra/portfolio.git"><img src="./assets/card-portfolio.svg" width="32%" alt="Portfolio: a hand-built website with lab write-ups. Live." /></a>
+  <a href="https://sonuupendra.vercel.app/"><img src="./assets/card-portfolio.svg" width="32%" alt="Portfolio: a hand-built website with lab write-ups. Live." /></a>
 </p>
 
 <br />
