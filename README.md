@@ -4,9 +4,9 @@
 
 <br />
 
-<a href="https://YOUR-PORTFOLIO.vercel.app"><img src="./assets/icons/globe.svg" width="16" alt="" /> Portfolio</a>
+<a href="https://sonuupendra.vercel.app/"><img src="./assets/icons/globe.svg" width="16" alt="" /> Portfolio</a>
 &nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="./assets/icons/linkedin.svg" width="16" alt="" /> LinkedIn</a>
+<a href="https://www.linkedin.com/in/sonuupendrabhat/"><img src="./assets/icons/linkedin.svg" width="16" alt="" /> LinkedIn</a>
 &nbsp;&nbsp;&nbsp;&nbsp;
 <a href="mailto:bhat.son@northeastern.edu"><img src="./assets/icons/mail.svg" width="16" alt="" /> Email</a>
 
